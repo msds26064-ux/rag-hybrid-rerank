@@ -1,0 +1,8 @@
+sentence-transformers>=2.7   # dense embeddings + cross-encoder re-ranker
+rank-bm25>=0.2.2             # BM25 keyword retrieval
+numpy>=1.24
+pypdf>=4.0
+# Generation backends (choose one; see README)
+transformers>=4.40           # local flan-t5 model, no API key needed
+torch>=2.1
+openai>=1.30                 # optional: OpenAI / Groq / Ollama via API
